@@ -1,33 +1,48 @@
-<p align="center">
-  <img alt="CometChat" src="https://assets.cometchat.io/website/images/logos/banner.png">
-</p>
+# Echoport
+Echoport is a small React project that plugs in a ready-made chat UI so you can get a clean messaging experience running without building every chat screen from zero.
 
-# CometChat UI Kit for React
+## What problem this solves
+Building chat is not only “send a message”. You end up spending days on things like:
+- conversation list screens
+- message bubbles, timestamps, attachments
+- typing indicators and read receipts
+- keeping messages updated in real time
+- handling edge cases when users refresh, switch chats, or lose connection
 
-The CometChat React UI Kit provides a pre-built user interface kit that developers can use to quickly integrate a reliable & fully-featured chat experience into an existing or a new app.
+Echoport is meant to save that time. It gives you a working chat interface quickly, so you can focus on your actual product features.
 
-<div style="display: flex; align-items: center; justify-content: center;">
-   <img src="./screenshots/sample_app_overview.png" />
-</div>
+## What you can do with it
+- Show an inbox style conversations list
+- Open a conversation and see the message thread
+- Send and receive messages in real time
+- Use a polished chat UI as a base, then customize styles and layout later
 
-## 🚀 Explore the Sample App!
+## Main features
+- Complete chat UI out of the box (inbox, messages, composer)
+- Real-time updates handled by the chat service layer
+- Simple configuration using environment variables
+- Easy to extend, add your own pages, route guards, theme changes, and custom components
 
-Dive straight into our [Sample App](https://github.com/cometchat/cometchat-uikit-react/blob/v6/sample-app/README.md#installation) to see CometChat UI Kit in action! Whether you're building a messaging app or enhancing your existing project, this sample app showcases the full potential of our React UI components.  
+## Tech used
+- React (web)
+- Node.js tooling (npm)
+- CometChat React UI Kit and CometChat SDK for chat UI and messaging capabilities
 
 ## Prerequisites
+- Node.js 18+ recommended
+- npm (comes with Node)
+- A CometChat account with app credentials:
+  - App ID
+  - Region
+  - Auth Key
+- Optional: test users created in your CometChat dashboard
 
-- Node.js >= 14.17.0
-- npm >= 7
+## Add environment variables
+- REACT_APP_COMETCHAT_APP_ID=your_app_id
+- REACT_APP_COMETCHAT_REGION=your_region
+- REACT_APP_COMETCHAT_AUTH_KEY=your_auth_key
 
-## Getting Started
+## Start the app
+- npm start
+- npm run dev
 
-To set up CometChat React UI Kit and utilize CometChat for your chat and calls functionality, you'll need to follow these steps:
-
-- Register at the [CometChat Dashboard](https://app.cometchat.com/) to create an account.
-- After registering, log into your CometChat account and create a new app. Once created, CometChat will generate an Auth Key and App ID for you. Keep these credentials secure as you'll need them later.
-- Check the [Key Concepts](https://www.cometchat.com/docs/fundamentals/key-concepts) to understand the basic components of CometChat.
-- Refer to the [Integration Steps](https://www.cometchat.com/docs/ui-kit/react/v6/integration) in our documentation to integrate the UI Kit into your React app.
-
-## Help and Support
-
-For issues running the project or integrating with our UI Kits, consult our [documentation](https://www.cometchat.com/docs/ui-kit/react/v6/integration) or create a [support ticket](https://help.cometchat.com/hc/en-us) or seek real-time support via the [CometChat Dashboard](https://app.cometchat.com/).
